@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Terms of Service — Outpost: Stardust</title>
+<style>
+  body { max-width: 46rem; margin: 0 auto; padding: 2rem 1.25rem 4rem;
+         font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+         color: #1a1a1a; background: #fff; }
+  h1 { font-size: 1.75rem; margin-bottom: .25rem; }
+  h2 { font-size: 1.15rem; margin-top: 2.25rem; border-bottom: 1px solid #e5e5e5; padding-bottom: .35rem; }
+  .meta { color: #666; font-size: .9rem; margin-bottom: 2rem; }
+  a { color: #0b57d0; }
+  code { background: #f2f2f2; padding: .1rem .3rem; border-radius: 3px; font-size: .9em; }
+</style>
+</head>
+<body>
+
+<h1>Terms of Service</h1>
+<p class="meta">
+  <strong>Outpost: Stardust</strong> &nbsp;·&nbsp;
+  Package <code>com.chotmakesgames.outpoststardust</code><br>
+  Effective date: 30 August 2026 &nbsp;·&nbsp; Last updated: 30 August 2026
+</p>
+
+<p>
+  These Terms of Service ("Terms") form an agreement between you and <strong>ChotMakesGames</strong>
+  ("we", "us"), based in Lusaka, Zambia, governing your use of the mobile game
+  <strong>Outpost: Stardust</strong> (the "Game"). By downloading, installing, or playing the Game you
+  accept these Terms. If you do not accept them, do not use the Game.
+</p>
+
+<h2>1. Licence</h2>
+<p>
+  We grant you a personal, non-exclusive, non-transferable, revocable licence to install and play the
+  Game on devices you own or control, for your own non-commercial entertainment. This is a licence to
+  use the Game, not a sale of it.
+</p>
+
+<h2>2. What you may not do</h2>
+<p>You agree not to:</p>
+<ul>
+  <li>copy, modify, translate, or create derivative works from the Game;</li>
+  <li>reverse engineer, decompile, or disassemble the Game, except to the extent this restriction is
+      prohibited by applicable law;</li>
+  <li>distribute, sell, sublicense, rent, or lease the Game or any part of it;</li>
+  <li>remove or obscure any proprietary notices in the Game;</li>
+  <li>use cheats, automation software, modified clients, or memory editors to alter gameplay,
+      currency, or progression;</li>
+  <li>interfere with advertising delivery, or generate artificial ad impressions or clicks;</li>
+  <li>attempt to obtain paid content without paying for it.</li>
+</ul>
+
+<h2>3. Intellectual property</h2>
+<p>
+  The Game, including its code, artwork, audio, characters, and name, is owned by ChotMakesGames or
+  its licensors and is protected by copyright and other intellectual property laws. All rights not
+  expressly granted in these Terms are reserved.
+</p>
+<p>
+  The Game includes third-party assets and software used under their respective licences. Those
+  components remain the property of their owners.
+</p>
+
+<h2>4. Purchases</h2>
+<p>
+  The Game offers one optional in-app purchase, the <strong>Premium Unlock</strong>, which removes
+  advertisements and unlocks additional content. It is a one-time, non-consumable purchase tied to the
+  Google account that bought it.
+</p>
+<p>
+  All purchases are processed by Google Play and are subject to the
+  <a href="https://play.google.com/intl/en/about/play-terms/">Google Play Terms of Service</a>. Prices
+  are shown in your local currency as reported by Google Play and may vary by country and over time.
+</p>
+<p>
+  <strong>Refunds are handled by Google Play, not by us.</strong> Requests should be made through
+  Google Play within the applicable refund window. We are unable to issue refunds directly, and cannot
+  reverse or restore a purchase that Google has refunded. Nothing in this section limits any statutory
+  refund or cancellation right you may have under the consumer law of your country.
+</p>
+<p>
+  If you reinstall the Game on a device signed into the same Google account, the Premium Unlock is
+  restored automatically. If it is not, a <strong>Restore Purchases</strong> option is available in the
+  Game.
+</p>
+
+<h2>5. Virtual items and currency</h2>
+<p>
+  The Game contains virtual items and currencies, including diamonds, energon, and money. These exist
+  only inside the Game, have <strong>no monetary value</strong>, cannot be exchanged for real money or
+  anything of real-world value, and are not your property. We may adjust, rebalance, or remove virtual
+  items and currencies at any time as part of updating the Game.
+</p>
+<p>
+  Virtual items and currency are not transferable between accounts or devices.
+</p>
+
+<h2>6. Saved progress</h2>
+<p>
+  Your progress is stored only on your own device. We operate no servers and hold no backup. Deleting
+  the Game's data, uninstalling the Game, resetting your device, or moving to a new device will result
+  in the permanent loss of your progress, and we cannot recover it.
+</p>
+<p>
+  The Premium Unlock is the exception: it is tied to your Google account rather than to your device,
+  and can be restored as described in section 4.
+</p>
+
+<h2>7. Advertising</h2>
+<p>
+  The Game is supported by advertising supplied by Google AdMob. Some rewards in the Game are offered
+  in exchange for voluntarily watching an advertisement; these are always optional. Advertisements are
+  supplied by third parties and we do not endorse and are not responsible for their content or for any
+  site or offer they lead to. Advertising is not shown to players who have purchased the Premium
+  Unlock.
+</p>
+
+<h2>8. Updates and availability</h2>
+<p>
+  We may update, change, or discontinue the Game or any of its features at any time, including
+  discontinuing the Game entirely. We are not obliged to provide support, updates, or continued
+  availability. Updates may be required for the Game to keep functioning.
+</p>
+
+<h2>9. Age requirement</h2>
+<p>
+  The Game is not directed at children under 13. If you are a minor in your jurisdiction, you may use
+  the Game only with the consent of a parent or guardian, who is responsible for any purchases made.
+</p>
+
+<h2>10. Termination</h2>
+<p>
+  This licence ends automatically if you breach these Terms. You may end it at any time by
+  uninstalling the Game. Sections 3, 5, 11, 12, and 13 survive termination.
+</p>
+
+<h2>11. Disclaimer of warranties</h2>
+<p>
+  The Game is provided <strong>"as is" and "as available", without warranty of any kind</strong>,
+  express or implied, including any implied warranties of merchantability, fitness for a particular
+  purpose, and non-infringement. We do not warrant that the Game will be uninterrupted, error-free, or
+  free of harmful components, or that defects will be corrected.
+</p>
+<p>
+  Some jurisdictions do not allow the exclusion of implied warranties, so parts of this section may
+  not apply to you.
+</p>
+
+<h2>12. Limitation of liability</h2>
+<p>
+  To the fullest extent permitted by law, we will not be liable for any indirect, incidental, special,
+  consequential, or punitive damages, or for any loss of data, progress, virtual items, or profits,
+  arising out of or relating to your use of the Game.
+</p>
+<p>
+  Our total liability to you for all claims relating to the Game will not exceed the greater of the
+  amount you paid us for the Game in the twelve months before the claim, or ten United States dollars
+  (US$10).
+</p>
+<p>
+  Nothing in these Terms excludes or limits liability that cannot lawfully be excluded or limited,
+  including liability for death or personal injury caused by negligence, or for fraud. Some
+  jurisdictions do not allow certain limitations of liability, so parts of this section may not apply
+  to you.
+</p>
+
+<h2>13. Governing law</h2>
+<p>
+  These Terms are governed by the laws of the Republic of Zambia, without regard to its conflict of
+  law rules. This does not deprive you of the protection of mandatory consumer laws of the country in
+  which you reside, or of the right to bring proceedings in your local courts where that right cannot
+  be waived.
+</p>
+
+<h2>14. Changes to these Terms</h2>
+<p>
+  We may revise these Terms as the Game changes. The "Last updated" date above reflects the current
+  version. Continuing to use the Game after a revision means you accept the revised Terms. If you do
+  not accept them, uninstall the Game.
+</p>
+
+<h2>15. Contact</h2>
+<p>
+  <strong>ChotMakesGames</strong>, Lusaka, Zambia<br>
+  <a href="mailto:chotmakesgames@gmail.com">chotmakesgames@gmail.com</a>
+</p>
+
+</body>
+</html>
